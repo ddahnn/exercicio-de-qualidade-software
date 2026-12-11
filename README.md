@@ -1,1 +1,1 @@
-# exercicio-de-qualidade-software
+# **atividades de qualidade de software**
