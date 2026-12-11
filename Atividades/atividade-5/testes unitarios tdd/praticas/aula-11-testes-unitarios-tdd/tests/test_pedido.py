@@ -42,13 +42,13 @@ def test_rejeita_item_com_quantidade_zero():
         calcular_total(itens)
 
 
-def test_taxa_entrega_ate_tres_km():
-    assert calcular_taxa_entrega(2, 50) == 5
+def test_taxa_entrega_ate_3_km():
+    assert calcular_taxa_entrega(2, 50) == 5.0
 
 
-def test_taxa_entrega_acima_de_tres_km():
-    assert calcular_taxa_entrega(4, 50) == 7
+def test_taxa_entrega_acima_de_3_km():
+    assert calcular_taxa_entrega(4, 50) == 7.0
 
 
-def test_entrega_gratuita_a_partir_de_cem_reais():
-    assert calcular_taxa_entrega(5, 100) == 0
+def test_entrega_gratuita_a_partir_de_100_reais():
+    assert calcular_taxa_entrega(5, 100) == 0.0

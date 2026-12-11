@@ -3,10 +3,10 @@
 ## 1. Preparar o ambiente
 
 ```bash
-py --version
-py -m pip install -r requirements.txt
-py -m pytest --version
-py -m pytest -q
+python --version
+python -m pip install -r requirements.txt
+python -m pytest --version
+python -m pytest -q
 ```
 
 ## 2. Exercicio formativo
@@ -53,3 +53,15 @@ Use `REGISTRO_TDD.md` para registrar pelo menos um ciclo completo.
 ## Observacao sobre venv
 
 Na proxima aula sera utilizado `venv`, um ambiente virtual isolado que mantem os pacotes do projeto separados dos demais projetos Python.
+
+## 5. Relatorio dos testes (Sabado Academico)
+
+No PowerShell, dentro deste diretorio, execute:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m pytest -v | Tee-Object -FilePath relatorio-testes.txt
+```
+
+O relatorio incluido foi gerado por uma execucao real de pytest em Linux
+(com o comando equivalente de terminal: `python -m pytest -v | tee relatorio-testes.txt`).
